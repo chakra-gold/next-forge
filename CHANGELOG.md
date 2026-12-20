@@ -1,3 +1,18 @@
+# Changelog
+
+## This copy (chakra-gold/next-forge)
+
+The entries in this section follow [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Everything below the
+divider is the upstream next-forge changelog, kept as imported.
+
+### [2024-11-03]
+
+#### Added
+
+- Imported the next-forge template at v2.9.3 as a single commit; README retitled "karma's next-forge".
+
+---
+
 # v2.9.3 (Sun Nov 03 2024)
 
 #### ⚠️ Pushed to `main`
